@@ -1,0 +1,160 @@
+div.insta-left{
+    width: 49.9999%;
+    height: 100vh;
+    float: left;
+    background-color: #fafafa;
+    border: 1% solid rgb(172, 156, 127);
+}
+div.insta-left h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    color: black;
+    padding-top: 1%;
+    font-weight: 500;
+    margin-bottom: 0%;
+}
+span{
+    color: #bb2379;
+    font-weight: 540;
+}
+div.insta-right{
+    width: 49.9999%;
+    border: 1% solid rgb(172, 156, 127);
+    height: 100vh;
+    float: right;
+    background-color: #ffffff;
+    text-align: center;
+    justify-content: center;
+}
+div.insta-right form{
+    float: inline-start;
+    padding: 20px;
+    padding-top: 90px;
+    padding-left: 50px;
+}
+div.insta-right form h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: #262626;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+div.insta-right input{
+    width: 250%;
+    height: 50px;
+    margin-bottom: 8px;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    background-color: #fafafa;
+    padding-left: 10px;
+}
+div.insta-right button{
+    width: 270%;
+    height: 35px;
+    margin-top: 10px;
+    background-color: #0095f6;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+}
+div.insta-right .log{
+    background-color: #0095f6;
+    margin-top: 15px;
+    color: white;
+    border-radius: 22px;
+}
+div.insta-right .forget{
+    background-color: #ffffff;
+    color: #0095f6;
+    border: none;
+    margin-top: 15px;
+    border-radius: 22px;
+}
+div.insta-right .facebook{
+    background-color: white;
+    margin-top: 15px;
+    color: #000000;
+    border: 1px solid grey;
+    border-radius: 22px;
+    text-decoration: none;
+}
+div.insta-right .create{
+    background-color: #ffffff;
+    color: #0095f6;
+    border: none;
+    margin-top: 15px;
+    border-radius: 22px;
+    border: 1px solid #0095f6;
+}
+div.insta-right form .p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #262626;
+    font-size: 14px;
+    justify-content: center;
+}
+.plogo{
+    display: block;
+    padding-top: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 51%;
+    float: center;
+    height: 50%;
+}
+img{
+    padding: 20px;
+    width: 74px;
+    height: 74px;
+    padding-left: 42px;
+    padding-top: 47px;
+    padding-bottom: 0%;
+}
+footer{
+    text-align: center;
+    padding-top: 200px;
+    background-color: whitesmoke;
+    border: 1% solid rgb(172, 156, 127);
+}
+.footer .f1 a{
+    font-weight: bold;
+    text-decoration: none;
+    padding-top: 10px;
+    color: #000000cb;
+}
+.footer f2{
+    color: white;
+    padding:auto;
+}
+.fa-facebook{
+    color: #1877f2;
+}
+a{
+    text-decoration: none;
+    color: #000000cb;
+    font-size: 14px;
+    margin: 8px;
+}
+footer .f2 select{
+    width: 150px;
+    height: 30px;
+    margin-top: 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+footer .f2 h1{
+    font-size: 14px;
+    color: #000000cb;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+.fa-meta{
+    color: #0088ff;
+}
+div.insta-right form p{
+    font-size: 20px;
+    color: #000000cb;
+    justify-content: center;
+}
