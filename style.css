@@ -15,7 +15,7 @@ div.insta-left h1{
     margin-bottom: 0%;
 }
 span{
-    color: #bb2379;
+    color: #ff006e;
     font-weight: 540;
 }
 div.insta-right{
@@ -64,6 +64,7 @@ div.insta-right .log{
     margin-top: 15px;
     color: white;
     border-radius: 22px;
+    height: 43px;
 }
 div.insta-right .forget{
     background-color: #ffffff;
@@ -71,14 +72,16 @@ div.insta-right .forget{
     border: none;
     margin-top: 15px;
     border-radius: 22px;
+    height: 43px;
 }
 div.insta-right .facebook{
     background-color: white;
     margin-top: 15px;
     color: #000000;
-    border: 1px solid grey;
+    border: 1px solid rgb(218, 218, 218);
     border-radius: 22px;
     text-decoration: none;
+    height: 43px;
 }
 div.insta-right .create{
     background-color: #ffffff;
@@ -87,12 +90,17 @@ div.insta-right .create{
     margin-top: 15px;
     border-radius: 22px;
     border: 1px solid #0095f6;
+    height: 43px;
 }
-div.insta-right form .p{
+div.insta-right .meta{
     font-family: Arial, Helvetica, sans-serif;
     color: #262626;
     font-size: 14px;
+    display: flex;
     justify-content: center;
+    border: none;
+    background-color: #ffffff;
+    align-items: center;
 }
 .plogo{
     display: block;
@@ -152,9 +160,4 @@ footer .f2 h1{
 }
 .fa-meta{
     color: #0088ff;
-}
-div.insta-right form p{
-    font-size: 20px;
-    color: #000000cb;
-    justify-content: center;
 }
