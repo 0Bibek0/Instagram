@@ -63,6 +63,7 @@ div.insta-right .log{
     background-color: #0095f6;
     margin-top: 15px;
     color: white;
+    cursor: pointer;
     border-radius: 22px;
     height: 43px;
 }
@@ -73,6 +74,7 @@ div.insta-right .forget{
     margin-top: 15px;
     border-radius: 22px;
     height: 43px;
+    cursor: pointer;
 }
 div.insta-right .facebook{
     background-color: white;
@@ -89,6 +91,7 @@ div.insta-right .create{
     border: none;
     margin-top: 15px;
     border-radius: 22px;
+    cursor: pointer;
     border: 1px solid #0095f6;
     height: 43px;
 }
@@ -118,25 +121,21 @@ img{
     padding-left: 42px;
     padding-top: 47px;
     padding-bottom: 0%;
+    background-color: #fafafa;
+}
+.fa-facebook{
+    color: #1877f2;
 }
 footer{
     text-align: center;
-    padding-top: 200px;
+    padding-top: 20px;
     background-color: whitesmoke;
     border: 1% solid rgb(172, 156, 127);
-}
-.footer .f1 a{
-    font-weight: bold;
-    text-decoration: none;
-    padding-top: 10px;
-    color: #000000cb;
+    bottom: 0;
 }
 .footer f2{
     color: white;
     padding:auto;
-}
-.fa-facebook{
-    color: #1877f2;
 }
 a{
     text-decoration: none;
@@ -148,8 +147,8 @@ footer .f2 select{
     width: 150px;
     height: 30px;
     margin-top: 10px;
-    border-radius: 5px;
-    display: inline-block;
+    flex: 1;
+    border: 1px solid #dbdbdb;
 }
 footer .f2 h1{
     font-size: 14px;
@@ -160,4 +159,11 @@ footer .f2 h1{
 }
 .fa-meta{
     color: #0088ff;
+}
+a:hover{
+    text-decoration: underline;
+}
+div.insta-right button:hover{
+    opacity: 0.9;
+    background-color: rgb(248, 247, 247);
 }

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook Login</title>
+  </head>
+  <body>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f0f2f5;
+      }
+      h1 {
+        font-family: Arial, sans-serif;
+        gap: 0px;
+        font-size: 18px;
+        font-weight: 500;
+        margin-bottom: 17px;
+        margin-top: 6px;
+      }
+      input {
+        width: 100%;
+        height: 50px;
+        margin-bottom: 8px;
+        border: 0.1px solid rgb(209, 208, 208);
+        border-radius: 8px;
+        background-color: white;
+        font-size: 16px;
+        padding-left: 10px;
+        margin-bottom: 15px;
+      }
+      .login {
+        background-color: white;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        width: 350px;
+        height: 350px;
+        text-align: center;
+      }
+      .log {
+        background-color: #1877f2;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 4px;
+        height: 45px;
+        cursor: pointer;
+        width: 104%;
+        font-size: larger;
+        margin-bottom: 10px;
+        font-weight: bold;
+      }
+      .forget {
+        background-color: transparent;
+        color: #1877f2;
+        border: none;
+        cursor: pointer;
+        height: auto;
+        margin-bottom: 8px;
+        font-weight: normal;
+        font-size: 14px;
+      }
+      .or {
+        margin: 10px 0;
+        color: #606770;
+      }
+      .create {
+        background-color: #42b72a;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        height: 45px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 17px;
+        width: 60%;
+        float: center;
+        font-weight: bold;
+      }
+      footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background-color: #f0f2f5;
+        padding: 10px 0;
+        text-align: center;
+      }
+      a{
+        text-decoration: none;
+        color: #000000cb;
+        font-size: 14px;
+        margin: 8px;
+        }
+    a:hover{
+        text-decoration: underline;
+        }
+    button:hover{
+    opacity: 0.9;
+    background-color: rgb(248, 247, 247);
+    }   
+    </style>
+    <div class="login">
+      <h1>Log Into Facebook</h1>
+      <input type="text" placeholder="Email or Phone Number" required />
+      <input type="password" placeholder="Password" required />
+      <button class="log" type="submit">Log In</button>
+      <button class="forget">Forgot Password?</button>
+      <p class="or">or</p>
+      <button class="create">Create New Account</button>
+    </div>
+    <footer>
+      <div class="f1">
+        <a href="#">Meta</a>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Jobs</a>
+        <a href="#">Help</a>
+        <a href="#">API</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Locations</a>
+        <a href="#">Instagram Lite</a>
+        <a href="#">Meta AI</a>
+        <a href="#">Threads</a>
+        <a href="#">Contact Uploading & Non-Users</a>
+        <a href="#">Meta Verified</a>
+      </div>
+    </footer>
+  </body>
+</html>
