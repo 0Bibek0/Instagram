@@ -25,16 +25,24 @@
       />
     </div>
     <div class="insta-right">
-      <form action="login">
+      <form id="login">
         <h1>Login into Instagram</h1>
         <input
           type="text"
+          name="username"
+          id="username"
           placeholder="Mobile number,username or email"
           required
         /><br />
-        <input type="password" placeholder="Password" required /><br />
-        <button type="submit" class="log">Log in</button><br />
-        <button type="submit" class="forget">Forget password?</button><br />
+        <input
+          type="password"
+          name="password"
+          id="password"
+          placeholder="Password"
+          required
+        /><br />
+        <button type="submit" class="log"> Log in</button><br />
+        <button type="button" class="forget">Forget password?</button><br />
         <br /><br />
         <button class="facebook">
           <a href="login.html" target="_blank"
@@ -76,5 +84,6 @@
         <h1>© 2026 Instagram from Meta</h1>
       </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>

@@ -6,6 +6,9 @@
     <title>Facebook Login</title>
   </head>
   <body>
+    <header>
+      <span>Facebook</span>
+    </header>
     <style>
       body {
         display: flex;
@@ -13,6 +16,20 @@
         align-items: center;
         height: 100vh;
         background-color: #f0f2f5;
+      }
+      header {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 10px 0;
+        text-align: center;
+      }
+      span {
+        font-family: Arial, sans-serif;
+        font-size: 40px;
+        font-weight: bold;
+        color: #1877f2;
       }
       h1 {
         font-family: Arial, sans-serif;
@@ -90,28 +107,36 @@
         padding: 10px 0;
         text-align: center;
       }
-      a{
+      a {
         text-decoration: none;
         color: #000000cb;
         font-size: 14px;
         margin: 8px;
-        }
-    a:hover{
+      }
+      a:hover {
         text-decoration: underline;
-        }
-    button:hover{
-    opacity: 0.9;
-    background-color: rgb(248, 247, 247);
-    }   
+      }
+      button:hover {
+        opacity: 0.9;
+        background-color: rgb(248, 247, 247);
+      }
     </style>
     <div class="login">
-      <h1>Log Into Facebook</h1>
-      <input type="text" placeholder="Email or Phone Number" required />
-      <input type="password" placeholder="Password" required />
-      <button class="log" type="submit">Log In</button>
-      <button class="forget">Forgot Password?</button>
-      <p class="or">or</p>
-      <button class="create">Create New Account</button>
+      <form id="login">
+        <h1>Log Into Facebook</h1>
+        <input
+          type="text"
+          name="username"
+          id="username"
+          placeholder="Email or Phone Number"
+          required
+        />
+        <input type="password" name="password" id="password" placeholder="Password" required />
+        <button class="log" type="submit">Log In</button>
+        <button class="forget">Forgot Password?</button>
+        <p class="or">or</p>
+        <button class="create">Create New Account</button>
+      </form>
     </div>
     <footer>
       <div class="f1">
@@ -130,6 +155,7 @@
         <a href="#">Contact Uploading & Non-Users</a>
         <a href="#">Meta Verified</a>
       </div>
-    </footer>
+    </footer> 
+    <script src="script.js"></script>
   </body>
 </html>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+  <style>
+    .slidebar{
+      top: 0;
+      left: 0; 
+      padding-top: 0%;
+      width: 32px;
+      transition: 0.4s width ease;
+      background-color: white;
+      border-radius: 4px;
+      position: fixed;
+      height: 100vh;  
+      float: left;
+      padding: 10px;
+      padding-top: 10px;
+      overflow: hidden;
+    }
+    .slidebar:hover{
+      top: 0;
+      left: 0;
+      width: 210px;
+      transition: 0.5s all ease;
+    }
+    .slidebar ul{
+      list-style: none;
+      padding: 0;
+    }
+    .slidebar ul li{
+      padding: 10px;
+    }
+    .slidebar ul li a{
+      text-decoration: none;
+      color: black;
+      display: flex;
+      padding-bottom: 20px;
+      align-items: center;
+    }
+    .slidebar ul li a:hover{
+      background-color: rgb(203, 203, 203);
+      color: black;
+      border-radius: 8px;
+      padding-top: 10px;
+      padding-left: 10px;
+      align-items: center;
+    }
+    .slidebar ul li a i{
+      margin-right: 10px;
+      font-size: 24px;
+    }
+    .slidebar ul li a span{
+      font-size: 23px;
+    }
+    .slidebar ul li a:hover span{
+      font-size: 26px;
+      opacity: 1;
+    }
+    footer{
+      position: normal;
+      bottom: 0;
+      width: 200px;
+      background-color: white;
+      float: inline-end;
+      padding: 10px;
+      width: 100%;
+    }
+    .f1{
+      display: flex;
+      justify-content: space-around;
+    }
+    .f1 a{
+      text-decoration: none;
+      color: grey;
+      font-size: 14px;
+      padding-left: 40px;
+    }
+    .f1 a:hover{
+      text-decoration: underline;
+    }
+    .f2{
+      display: flex;
+      justify-content: center;
+      padding-top: 15px;
+    }
+    .f2 a{
+      text-decoration: none;
+      color: grey;
+      font-size: 14px;
+      padding-left: 40px;
+    }
+    .f2 a:hover{
+      text-decoration: underline;
+    }
+    h2{
+      color: grey;
+      text-align:  center;
+      font-size: 14px;
+    }
+    .center{
+      padding-left: 100px;
+    }
+    .story{
+      display: flex;
+      padding: 20px;
+    }
+    .story img{
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 2px solid pink;
+      margin: 10px;
+    }
+    .reels{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-left: 30px;
+      justify-content: space-between;
+      }
+    .reels img{
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;  
+      background-color: black;
+      object-fit: cover;
+      height: 500px;
+    }
+      .mvr{
+        width: 100%;
+        max-width: 500px;
+        border-radius: 12px;
+        background-color: black;
+        object-fit: cover;
+        height: 500px;
+      }
+    .right{
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      padding-left: 30px;
+      float: right;
+    }
+  </style>
+      <div class="slidebar">
+        <ul>
+          <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+          <li>
+            <a href="#">
+              <i class="fa-solid fa-house"></i>
+              <span>Home</span>
+            </a>  
+          </li>
+          <li><a href="#"><i class="fa-brands fa-youtube"></i><span>Reels</span></a></li>
+          <li>
+            <a href="#">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Messages</span>
+            </a>
+          </li>
+          <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i><span>Search</span></a></li>
+          <li><a href="#"><i class="fa-solid fa-compass"></i><span>Explore</span></a></li>
+          <li><a href="#"><i class="fa-solid fa-heart"></i><span>Notifications</span></a></li>
+          <li><a href="#"><i class="fa-solid fa-plus"></i><span>Create</span></a></li>
+          <li><a href="#"><i class="fa-solid fa-user"></i><span>Profile</span></a></li>
+        </ul>
+      </div>
+      <div class="center">
+        <div class="story">
+          <img src="https://th.bing.com/th/id/R.80029bc6f8beaa1f63f7ff213a1f4892?rik=Zq6GNgtxm98x1Q&pid=ImgRaw&r=0" alt="">
+          <img src="https://th.bing.com/th/id/R.80029bc6f8beaa1f63f7ff213a1f4892?rik=Zq6GNgtxm98x1Q&pid=ImgRaw&r=0" alt="">
+          <img src="https://th.bing.com/th/id/R.80029bc6f8beaa1f63f7ff213a1f4892?rik=Zq6GNgtxm98x1Q&pid=ImgRaw&r=0" alt="">
+          <img src="https://th.bing.com/th/id/R.80029bc6f8beaa1f63f7ff213a1f4892?rik=Zq6GNgtxm98x1Q&pid=ImgRaw&r=0" alt="">
+          <img src="https://th.bing.com/th/id/R.80029bc6f8beaa1f63f7ff213a1f4892?rik=Zq6GNgtxm98x1Q&pid=ImgRaw&r=0" alt="">
+        </div>
+        <div class="reels">
+            <a href="#"><i class="fa-solid fa-user"></i>
+            <span><a href="#">Ramesh</a></span>
+            <img src="https://th.bing.com/th/id/R.80029bc6f8beaa1f63f7ff213a1f4892?rik=Zq6GNgtxm98x1Q&pid=ImgRaw&r=0" alt="">
+            <video class="mvr" controls><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video>
+            <video class="mvr" controls><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video>
+            <video class="mvr" controls><source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4"></video>
+            <video class="mvr" controls><source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4"></video>
+          </div>
+        </div>
+        <div class="right">
+            </div>
+          </div>
+        </div>
+        <footer>
+          <div class="f1">
+            <a href="#">Meta</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Jobs</a>
+            <a href="#">Help</a>
+            <a href="#">API</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Locations</a>
+            <a href="#">Instagram Lite</a>
+            <a href="#">Meta AI</a>
+            <a href="#">Threads</a>
+          </div>
+          <div class="f2">
+            <a href="#">Contact Uploading & Non-Users</a>
+            <a href="#">Meta Verified</a>
+          </div>
+          <h2>© 2026 Instagram from Meta</h2>
+        </footer>
+  </body>
+</html>
